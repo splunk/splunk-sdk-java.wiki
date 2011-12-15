@@ -40,7 +40,7 @@ directory. You will need to:
 Once you've done updating the version, changelog, etc, you can merge your
 change back to `master`.
 
-### Update Javadocs in the gh-pages branch
+### Update Javadocs in the `gh-pages` branch
 
 1.	Build the Javadocs by typing `ant javadoc`
 2.      Checkout the `gh-pages` branch
