@@ -40,6 +40,17 @@ directory. You will need to:
 Once you've done updating the version, changelog, etc, you can merge your
 change back to `master`.
 
+### Update Javadocs in the gh-pages branch
+
+1.	Build the Javadocs by typing `ant javadoc`
+2.      Checkout the `gh-pages` branch
+3.      Copy the javadocs from `./dist/docs` to `./docs/<version>` where
+        version is the version number of the release
+4.      Commit and push   
+
+The updated Javadocs will now be available at 
+http://splunk.github.com/splunk-sdk-java/docs/<version>
+
 ### Add a tag 
 
 The new release is now in the `master` branch. You need to add a tag that
