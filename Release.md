@@ -44,12 +44,12 @@ change back to `master`.
 
 1.	Build the Javadocs by typing `ant javadoc`
 2.      Checkout the `gh-pages` branch
-3.      Copy the javadocs from `./dist/docs` to `./docs/<version>` where
-        version is the version number of the release
+3.      Copy the javadocs from `./dist/docs` to `./docs/{version}` where
+        {version} is the version number of the release
 4.      Commit and push   
 
 The updated Javadocs will now be available at 
-http://splunk.github.com/splunk-sdk-java/docs/<version>
+http://splunk.github.com/splunk-sdk-java/docs/{version}
 
 ### Add a tag 
 
