@@ -35,6 +35,8 @@ directory. You will need to:
 2. 	Put information about which bugs were resolved, features were added,
 	etc. Please err on the side of verbosity here.
 
+Do not delete old changelog entries.
+
 ### Merge into `master`
 
 Once you've done updating the version, changelog, etc, you can merge your
