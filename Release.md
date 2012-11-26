@@ -18,7 +18,8 @@ In general, all the following work should be done in the `release/*` branch.
 ### Update Version Number
 
 To update the version number, you need to update the `version.number`
-property in the `build.properties` file in the root directory.
+property in the `build.xml` file in the root directory.
+Additionally the `User-Agent` field of the `HttpService` class should be updated.
 
 Our version number policy is not set in stone. In general, minor releases
 should be single point (0.1.0 to 0.1.1), major releases should be double
