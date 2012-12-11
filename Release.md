@@ -20,13 +20,6 @@ these steps are only meant to be taken by the SDK maintainers.
     * Install the SDK in a clean VM.
     * Run test suite.
     * Run the SDK examples.
-* Update the `gh-pages` branch: **(TODO: Check these steps...)**
-    1. Build the Javadocs by typing `ant javadoc`.
-    2. Checkout the `gh-pages` branch.
-    3. Copy the javadocs from `./dist/docs` to `./docs/1.0`.
-    4. Commit and push.
-    5. Check that the docs are available at:
-       http://splunk.github.com/splunk-sdk-java/docs/1.0
 * Merge to `master` locally. Ensure the commit message is "Release 1.0".
     * `git checkout master`
     * `git merge --no-ff -m "Release 1.0" release/1.0`
