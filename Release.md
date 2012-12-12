@@ -33,7 +33,7 @@ these steps are only meant to be taken by the SDK maintainers.
     * Press "Start Upload".
     * Make sure the JAR appears on the downloads page.
     * Download the JAR and make sure the checksum matches the original file.
-* Have Andrea update the README with the URL to download the JAR, and commit
+* Have docs writer update the README with the URL to download the JAR, and commit
   the change to the `release/1.0` branch.
 * Merge to `master` locally. Ensure the commit message is "Release 1.0".
     * `git checkout master`
