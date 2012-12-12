@@ -20,14 +20,6 @@ these steps are only meant to be taken by the SDK maintainers.
     * Install the SDK in a clean VM.
     * Run test suite.
     * Run the SDK examples.
-* Merge to `master` locally. Ensure the commit message is "Release 1.0".
-    * `git checkout master`
-    * `git merge --no-ff -m "Release 1.0" release/1.0`
-* Tag the above commit as `1.0`.
-    * `git tag 1.0`
-* Push the `master` and the `1.0` tag to GitHub.
-    * `git push origin master`
-    * `git push --tags`
 * Upload a new JAR to GitHub Downloads tab:
     * `ant dist`
     * Rename `dist/splunk.jar` to `dist/splunk-1.0.jar`
@@ -37,6 +29,16 @@ these steps are only meant to be taken by the SDK maintainers.
     * Press "Start Upload".
     * Make sure the JAR appears on the downloads page.
     * Download the JAR and make sure the checksum matches the original file.
+* Have Andrea update the README with the URL to download the JAR, and commit
+  the change to the `release/1.0` branch.
+* Merge to `master` locally. Ensure the commit message is "Release 1.0".
+    * `git checkout master`
+    * `git merge --no-ff -m "Release 1.0" release/1.0`
+* Tag the above commit as `1.0`.
+    * `git tag 1.0`
+* Push the `master` and the `1.0` tag to GitHub.
+    * `git push origin master`
+    * `git push --tags`
 * Delete the release branch:
     * `git push origin :release/1.0`
     * `git branch -d release/1.0`
