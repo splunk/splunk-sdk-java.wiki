@@ -24,17 +24,13 @@ these steps are only meant to be taken by the SDK maintainers.
     * Install the SDK in a clean VM.
     * Run test suite.
     * Run the SDK examples.
-* Upload a new JAR to GitHub Downloads tab:
-    * `ant dist`
-    * Rename `dist/splunk.jar` to `dist/splunk-1.0.jar`
-    * Go to: https://github.com/splunk/splunk-sdk-java/downloads
-    * Click "Choose a new file" and select the JAR.
-    * Enter "Release 1.0" for the description.
-    * Press "Start Upload".
+* Upload a new JAR to download.splunk.com:
+    * Post the JAR to the "Java SDK" folder on splunk.box.com.
+    * Email the web team with a request to upload the file to our site.
     * Make sure the JAR appears on the downloads page.
     * Download the JAR and make sure the checksum matches the original file.
-* Have docs writer update the README with the URL to download the JAR, and commit
-  the change to the `release/1.0` branch.
+    * Have Docs team update the JAR links (readme, Dev Portal).
+    * Commit the change to the `release/1.0` branch.
 * Merge to `master` locally. Ensure the commit message is "Release 1.0".
     * `git checkout master`
     * `git merge --no-ff -m "Release 1.0" release/1.0`
