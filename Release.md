@@ -25,8 +25,9 @@ these steps are only meant to be taken by the SDK maintainers.
     * Run test suite.
     * Run the SDK examples.
 * Upload a new JAR to download.splunk.com:
-    * Post the JAR to the "Java SDK" folder on splunk.box.com.
-    * Email the web team with a request to upload the file to our site.
+    * Post the JAR to the "Java SDK" folder on splunk.box.com, 
+      then email the Web team with a request to upload the file 
+      to download.splunk.com (PM or Docs can do this task).
     * Make sure the JAR appears on the downloads page.
     * Download the JAR and make sure the checksum matches the original file.
     * Have Docs team update the JAR links (readme, Dev Portal).
