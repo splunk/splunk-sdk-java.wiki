@@ -16,6 +16,9 @@ these steps are only meant to be taken by the SDK maintainers.
 ### Release Steps
 
 * Create release branch off of develop (`release/1.0`).
+    * `git checkout develop`
+    * `git pull`
+    * `git checkout -b release/1.0`
 * Update the version number:
     * Update the `version.number` property in the `build.xml`
       file in the root directory.
