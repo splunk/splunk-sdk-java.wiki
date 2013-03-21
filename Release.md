@@ -18,7 +18,7 @@ these steps are only meant to be taken by the SDK maintainers.
 
 ### Release Steps
 
-* Create release branch off of develop (`release/1.0`).
+* Create release branch off of develop (`release/1.1`).
     * `git checkout develop`
     * `git pull`
     * `git checkout -b release/1.0`
@@ -38,17 +38,17 @@ these steps are only meant to be taken by the SDK maintainers.
     * Download the JAR and make sure the checksum matches the original file.
     * Have Docs team update the JAR links (readme, Dev Portal).
     * Commit the change to the `release/1.0` branch.
-* Merge to `master` locally. Ensure the commit message is "Release 1.0".
+* Merge to `master` locally. Ensure the commit message is "Release 1.1".
     * `git checkout master`
-    * `git merge --no-ff -m "Release 1.0" release/1.0`
-* Tag the above commit as `1.0`.
-    * `git tag 1.0`
-* Push the `master` and the `1.0` tag to GitHub.
+    * `git merge --no-ff -m "Release 1.1" release/1.1`
+* Tag the above commit as `1.1`.
+    * `git tag 1.1`
+* Push the `master` and the `1.1` tag to GitHub.
     * `git push origin master`
     * `git push --tags`
 * Delete the release branch:
-    * `git push origin :release/1.0`
-    * `git branch -d release/1.0`
+    * `git push origin :release/1.1`
+    * `git branch -d release/1.1`
 * Sanity check that released version works:
     * *Check with the Product Manager for what should be done here. (And update this bullet with the decision!)*
 * Verify with Docs team that:
