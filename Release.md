@@ -50,7 +50,7 @@ these steps are only meant to be taken by the SDK maintainers.
 * Sanity check that released version works:
     * *Check with the Product Manager for what should be done here. (And update this bullet with the decision!)*
 * Verify with Docs team that:
-    * The SDK ZIP and JAR files have been posted.
+    * The ZIP and JAR files have been posted.
     * Readme is ready. For point releases, the version number needs to be updated at a minimum.
     * Changelog is ready, includes a list of changes for the current version.
     * Dev Portal updates are ready to be pushed. For point releases, the "What's new" page and download links need to be updated at the very least.
