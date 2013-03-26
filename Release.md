@@ -30,15 +30,10 @@ these steps are only meant to be taken by the SDK maintainers.
     * Install the SDK in a clean VM.
     * Run test suite.
     * Run the SDK examples.
-* Upload a new JAR to download.splunk.com:
+* Build a new JAR and ZIP with the updated version number:
     * Make sure the JAR is built with JDK 6.
-    * Post the JAR to the "Java SDK" folder on splunk.box.com, 
-      then email the Web team with a request to upload the file 
-      to download.splunk.com (PM or Docs can do this task).
-    * Make sure the JAR appears on the downloads page.
-    * Download the JAR and make sure the checksum matches the original file.
-    * Have Docs team update the JAR links (readme, Dev Portal).
     * Commit the change to the `release/1.0` branch.
+    * Send the SDK JAR and ZIP files to your Docs team.
 * Merge to `master` locally. Ensure the commit message is "Release 1.1".
     * `git checkout master`
     * `git merge --no-ff -m "Release 1.1" release/1.1`
@@ -54,10 +49,13 @@ these steps are only meant to be taken by the SDK maintainers.
 * Sanity check that released version works:
     * *Check with the Product Manager for what should be done here. (And update this bullet with the decision!)*
 * Verify with Docs team that:
+    * The SDK ZIP and JAR files have been posted.
     * Readme is ready. For point releases, the version number needs to be updated at a minimum.
     * Changelog is ready, includes a list of changes for the current version.
-    * Dev Portal updates are ready to be pushed. For point releases, the "What's new" page needs to be updated at a minimum.
+    * Dev Portal updates are ready to be pushed. For point releases, the "What's new" page and download links need to be updated at the very least.
     * The API Reference (docs.splunk.com/Documentation/SDK) is ready to be published.
+* Verify the posted JAR:
+    * Download the JAR and make sure the checksum matches the original file.
 * Hand off to marketing to announce. See next section.
 
 ### Announce!
