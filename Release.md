@@ -30,10 +30,11 @@ these steps are only meant to be taken by the SDK maintainers.
     * Install the SDK in a clean VM.
     * Run test suite.
     * Run the SDK examples.
-* Build a new JAR and ZIP with the updated version number:
-    * Make sure the JAR is built with JDK 6.
+* Build a new JAR and ZIP of the SDK: 
+    * Make sure the JAR is built with **JDK 6**.
+    * Make sure the files reflect the current version (for example, splunk-splunk-sdk-java-1.1.zip, splunk-1.1.jar).
     * Commit the change to the `release/1.0` branch.
-    * Send the SDK JAR and ZIP files to your Docs team.
+    * Send the JAR and ZIP files to your Docs team.
 * Merge to `master` locally. Ensure the commit message is "Release 1.1".
     * `git checkout master`
     * `git merge --no-ff -m "Release 1.1" release/1.1`
