@@ -26,6 +26,7 @@ these steps are only meant to be taken by the SDK maintainers.
     * Update the `version.number` property in the `build.xml`
       file in the root directory.
     * Update the `User-Agent` field of the `HttpService` class.
+    * Update README.md
 * Make sure the version number change didn't break anything:
     * Install the SDK in a clean VM.
     * Run test suite.
