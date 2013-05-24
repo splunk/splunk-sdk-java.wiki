@@ -50,14 +50,16 @@ these steps are only meant to be taken by the SDK maintainers.
     * `git branch -d release/1.1`
 * Sanity check that released version works:
     * *Check with the Product Manager for what should be done here. (And update this bullet with the decision!)*
-* Verify with Docs team that:
-    * The ZIP and JAR files have been posted.
-    * Readme is ready. For point releases, the version number needs to be updated at a minimum.
-    * Changelog is ready, includes a list of changes for the current version.
-    * Dev Portal updates are ready to be pushed. For point releases, the "What's new" page and download links need to be updated at the very least.
-    * The API Reference (docs.splunk.com/Documentation/SDK) is ready to be published.
+* Work with Docs team to:
+    * Post ZIP and JAR files.
+    * Update Readme. For point releases, the version number needs to be updated at a minimum.
+    * Update Changelog, includes a list of changes for the current version.
+    * Update Dev Portal and push. For point releases, the "What's new" page and download links need to be updated at the very least.
+    * Publish the API Reference (docs.splunk.com/Documentation/SDK).
+    * Create both MD5 and SHA-512 hashes from *final* ZIP download. Docs will contact the Web team to upload these files.
 * Verify the posted JAR:
     * Download the JAR and make sure the checksum matches the original file.
+
 * Hand off to marketing to announce. See next section.
 
 ### Announce!
