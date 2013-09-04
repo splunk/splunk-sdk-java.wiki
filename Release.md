@@ -51,6 +51,64 @@ these steps are only meant to be taken by the SDK maintainers.
     * `git branch -d release/1.2`
 * Sanity check that released version works:
     * *Check with the Product Manager for what should be done here. (And update this bullet with the decision!)*
+* Deploy to ArtifactoryOnline
+    * Install [Apache Maven 3](http://maven.apache.org/download.cgi). On OS X you can  
+      `sudo port install maven3`
+    * Create or update ~/.m2/settings.xml with these settings
+
+            <!-- [Settings Reference]: http://maven.apache.org/settings.html -->
+            <settings>
+              <activeProfiles>
+                <activeProfile>splunk</activeProfile>
+              </activeProfiles>
+              <profiles>
+                <profile>
+                  <id>splunk</id>
+                  <repositories>
+                    <!-- [Splunk artifactory]: http://splunk.artifactoryonline.com -->
+                    <repository>
+                      <name>Splunk releases</name>
+                      <id>splunk-releases</id>
+                      <url>http://splunk.artifactoryonline.com/splunk/libs-releases/</url>
+                      <releases>
+                        <enabled>true</enabled>
+                      </releases>
+                      <snapshots>
+                        <enabled>false</enabled>
+                      </snapshots>
+                    </repository>
+                    <repository>
+                      <name>Splunk snapshots</name>
+                      <id>splunk-snapshots</id>
+                      <url>http://splunk.artifactoryonline.com/splunk/libs-snapshots/</url>
+                      <releases>
+                        <enabled>false</enabled>
+                      </releases>
+                      <snapshots>
+                        <enabled>true</enabled>
+                      </snapshots>
+                    </repository>
+                  </repositories>
+                </profile>
+              </profiles>
+              <servers>
+                <server>
+                  <id>splunk-production-artifactory</id>
+                  <username>nluthra</username>
+                  <password>sk8free</password>
+                  <filePermissions>664</filePermissions>
+                  <directoryPermissions>775</directoryPermissions>
+                </server>
+                <server>
+                  <id>splunk-staging-artifactory</id>
+                  <filePermissions>664</filePermissions>
+                  <directoryPermissions>775</directoryPermissions>
+                </server>
+              </servers>
+            </settings>
+                                                            
+    * `deploy production`
+    * Verify the contents of http://splunk.artifactoryonline.com/splunk/libs-releases/com/splunk/splunk/.
 * Work with Docs team to:
     * Post ZIP and JAR files.
     * Update Readme. For point releases, the version number needs to be updated at a minimum.
