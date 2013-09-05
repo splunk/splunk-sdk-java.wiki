@@ -57,7 +57,7 @@ these steps are only meant to be taken by the SDK maintainers.
       * On OS X with [MacPorts](http://www.macports.org/install.php) installed  
       `sudo port install maven3`
       * On Windows download [apache-maven-3.1.0-bin.zip](http://www.poolsaboveground.com/apache/maven/maven-3/3.1.0/source/apache-maven-3.1.0-src.zip), unzip to %PROGRAMFILES%, and add %PROGRAMFILES%\\apache-maven-3.1.0\\bin to your path.
-    * Create or update ~/.m2/settings.xml with these settings
+    * Create or update ~/.m2/settings.xml with these settings.
 
             <!-- [Settings Reference]: http://maven.apache.org/settings.html -->
             <settings>
@@ -99,15 +99,20 @@ these steps are only meant to be taken by the SDK maintainers.
                   <id>splunk-production-artifactory</id>
                   <filePermissions>664</filePermissions>
                   <directoryPermissions>775</directoryPermissions>
+                  <username>deployer</username>
+                  <password>{IJnVXKkQLnQHBIg7IxYqXU8s/TNCnjw+ChQKVxAFPd0=}</password>
                 </server>
                 <server>
                   <id>splunk-staging-artifactory</id>
                   <filePermissions>664</filePermissions>
                   <directoryPermissions>775</directoryPermissions>
+                  <username>deployer</username>
+                  <password>{4QWPly1kZPoHVqDWbIpDV0rgivMCQJ4LXH3ZLAMSrp8=}</password>
                 </server>
               </servers>
             </settings>
 
+    * Request access to the Splunk settings-security.xml file.
     * `./deploy production`
     * Verify the contents of http://splunk.artifactoryonline.com/splunk/libs-releases/com/splunk/splunk/. See [deploy.md](https://github.com/splunk/splunk-sdk-java/blob/dnoble--Deploy-to-Artifactory-Online/deploy.md) for guidance.
 * Work with Docs team to:
