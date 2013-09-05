@@ -52,7 +52,7 @@ these steps are only meant to be taken by the SDK maintainers.
 * Sanity check that released version works:
     * *Check with the Product Manager for what should be done here. (And update this bullet with the decision!)*
 * Deploy to ArtifactoryOnline
-    * Install [Apache Maven 3](http://maven.apache.org/download.cgi). On OS X you can  
+    * Install [Apache Maven 3](http://maven.apache.org/download.cgi). On OS X with [MacPorts](http://www.macports.org/install.php) installed you can  
       `sudo port install maven3`
     * Create or update ~/.m2/settings.xml with these settings
 
