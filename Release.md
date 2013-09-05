@@ -94,8 +94,6 @@ these steps are only meant to be taken by the SDK maintainers.
               <servers>
                 <server>
                   <id>splunk-production-artifactory</id>
-                  <username>****</username>
-                  <password>****</password>
                   <filePermissions>664</filePermissions>
                   <directoryPermissions>775</directoryPermissions>
                 </server>
