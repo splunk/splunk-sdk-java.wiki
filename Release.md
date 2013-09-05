@@ -109,7 +109,7 @@ these steps are only meant to be taken by the SDK maintainers.
             </settings>
 
     * `./deploy production`
-    * Verify the contents of http://splunk.artifactoryonline.com/splunk/libs-releases/com/splunk/splunk/. See deploy.md for guidance.
+    * Verify the contents of http://splunk.artifactoryonline.com/splunk/libs-releases/com/splunk/splunk/. See [deploy.md](https://github.com/splunk/splunk-sdk-java/blob/dnoble--Deploy-to-Artifactory-Online/deploy.md) for guidance.
 * Work with Docs team to:
     * Post ZIP and JAR files.
     * Update Readme. For point releases, the version number needs to be updated at a minimum.
