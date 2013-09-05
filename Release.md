@@ -56,7 +56,7 @@ these steps are only meant to be taken by the SDK maintainers.
       * On Linux download [apache-maven-3.1.0-bin.tar.gz](http://www.poolsaboveground.com/apache/maven/maven-3/3.1.0/binaries/apache-maven-3.1.0-bin.tar.gz), untar to /opt, and add /opt/apache-maven-3.1.0/bin to your path.
       * On OS X with [MacPorts](http://www.macports.org/install.php) installed  
       `sudo port install maven3`
-      * On Windows download [apache-maven-3.1.0-bin.zip](http://www.poolsaboveground.com/apache/maven/maven-3/3.1.0/source/apache-maven-3.1.0-src.zip), unzip to %PROGRAMFILES%, and add %PROGRAMFILES%\\apache-maven-3.1.0/bin to your path.
+      * On Windows download [apache-maven-3.1.0-bin.zip](http://www.poolsaboveground.com/apache/maven/maven-3/3.1.0/source/apache-maven-3.1.0-src.zip), unzip to %PROGRAMFILES%, and add %PROGRAMFILES%\\apache-maven-3.1.0\\bin to your path.
     * Create or update ~/.m2/settings.xml with these settings
 
             <!-- [Settings Reference]: http://maven.apache.org/settings.html -->
