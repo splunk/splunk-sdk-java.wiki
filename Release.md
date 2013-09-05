@@ -112,7 +112,6 @@ these steps are only meant to be taken by the SDK maintainers.
               </servers>
             </settings>
 
-    * Request access to the Splunk settings-security.xml file.
     * `./deploy production`
     * Verify the contents of http://splunk.artifactoryonline.com/splunk/libs-releases/com/splunk/splunk/. See [deploy.md](https://github.com/splunk/splunk-sdk-java/blob/dnoble--Deploy-to-Artifactory-Online/deploy.md) for guidance.
 * Work with Docs team to:
