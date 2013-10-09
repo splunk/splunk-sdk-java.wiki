@@ -11,7 +11,7 @@ these steps are only meant to be taken by the SDK maintainers.
     * For updates that could apply to other SDKs as well, update the release instructions page for every other SDK.
 * Update changelog.
 * Run test suite on full test matrix.
-* Install `random_numbers.spl` (found in `dist/` after running `ant dist` on the repository) on Linux (32-bit and 64-bit), MacOS X (64-bit), and Windows (32-bit and 64-bit), create a new random_numbers input, and check that it generates events by running the search "*" with time range "Real time (all time)".
+* Install `random_numbers.spl` (found in `dist/` after running `ant dist` on the repository) on Linux (32-bit and 64-bit), MacOS X (64-bit), and Windows (32-bit and 64-bit), for all supported versions of Splunk in the test matrix, create a new random_numbers input, and check that it generates events by running the search "*" with time range "Real time (all time)".
 * Run all examples.
 * Run all dev.splunk.com code samples.
 * Remove old temporary branches. This includes feature branches, old release branches, and most branches that have been merged to develop.
@@ -19,36 +19,38 @@ these steps are only meant to be taken by the SDK maintainers.
 
 ### Release Steps
 
-* Create release branch off of develop (`release/1.2`).
+* Create release branch off of develop (`release/1.2.1`).
     * `git checkout develop`
     * `git pull`
-    * `git checkout -b release/1.2`
+    * `git checkout -b release/1.2.1`
 * Update the version number:
     * Update the `version.number` property in the `build.xml`
       file in the root directory.
     * Update the `User-Agent` field of the `HttpService` class.
     * Update README.md
+    * Update the line `declare -r version="??"` in `deploy`.
+    * Update the version everywhere in `deploy.md`.
 * Make sure the version number change didn't break anything:
     * Install the SDK in a clean VM.
     * Run test suite.
     * Run the SDK examples.
 * Build a new JAR and ZIP of the SDK: 
     * Make sure the JAR is built with **JDK 6**.
-    * Make sure the files reflect the current version (for example, splunk-splunk-sdk-java-1.2.zip, splunk-1.2.jar).
-    * Commit the change to the `release/1.2` branch.
+    * Make sure the files reflect the current version (for example, `splunk-splunk-sdk-java-1.2.1.zip`, `splunk-1.2.1.jar`).
+    * Commit the change to the `release/1.2.1` branch.
     * Send the JAR and ZIP files to your Docs team.
-* Merge to `master` locally. Ensure the commit message is "Release 1.2".
+* Merge to `master` locally. Ensure the commit message is "Release 1.2.1".
     * `git checkout master`
-    * `git merge --no-ff -m "Release 1.2" release/1.2`
+    * `git merge --no-ff -m "Release 1.2.1" release/1.2.1`
     * `git commit`
 * Tag the above commit as `1.2`.
-    * `git tag 1.2`
-* Push the `master` and the `1.2` tag to GitHub.
+    * `git tag 1.2.1`
+* Push the `master` and the `1.2.1` tag to GitHub.
     * `git push origin master`
     * `git push --tags`
 * Delete the release branch:
-    * `git push origin :release/1.2`
-    * `git branch -d release/1.2`
+    * `git push origin :release/1.2.1`
+    * `git branch -d release/1.2.1`
 * Sanity check that released version works:
     * *Check with the Product Manager for what should be done here. (And update this bullet with the decision!)*
 * Deploy to ArtifactoryOnline
