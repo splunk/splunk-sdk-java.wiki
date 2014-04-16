@@ -103,15 +103,15 @@ these steps are only meant to be taken by the SDK maintainers.
                   <id>splunk-production-artifactory</id>
                   <filePermissions>664</filePermissions>
                   <directoryPermissions>775</directoryPermissions>
-                  <username>deployer</username>
-                  <password>{IJnVXKkQLnQHBIg7IxYqXU8s/TNCnjw+ChQKVxAFPd0=}</password>
+                  <username>***</username>
+                  <password>***</password>
                 </server>
                 <server>
                   <id>splunk-staging-artifactory</id>
                   <filePermissions>664</filePermissions>
                   <directoryPermissions>775</directoryPermissions>
-                  <username>deployer</username>
-                  <password>{4QWPly1kZPoHVqDWbIpDV0rgivMCQJ4LXH3ZLAMSrp8=}</password>
+                  <username>***</username>
+                  <password>***</password>
                 </server>
               </servers>
             </settings>
