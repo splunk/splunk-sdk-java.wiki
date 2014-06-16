@@ -61,7 +61,7 @@ these steps are only meant to be taken by the SDK maintainers.
       * On OS X with [MacPorts](http://www.macports.org/install.php) installed  
       `sudo port install maven3`
       * On Windows download [apache-maven-3.1.0-bin.zip](http://www.poolsaboveground.com/apache/maven/maven-3/3.1.0/source/apache-maven-3.1.0-src.zip), unzip to %PROGRAMFILES%, and add %PROGRAMFILES%\\apache-maven-3.1.0\\bin to your path.
-    * [Create or update your maven configuration](http://eswiki.splunk.com/Category:Dev_Platform#Deploying_to_Artifactory_using_Maven).
+    * [Create or update your maven configuration](https://confluence.splunk.com/display/PROD/SDKs#SDKs-DeployingtoArtifactoryusingMaven).
     * `./deploy production`
     * Verify the contents of http://splunk.artifactoryonline.com/splunk/libs-releases/com/splunk/splunk/. See [deploy.md](https://github.com/splunk/splunk-sdk-java/blob/dnoble--Deploy-to-Artifactory-Online/deploy.md) for guidance.
 * Work with Docs team to:
