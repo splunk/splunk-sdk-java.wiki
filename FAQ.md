@@ -1,11 +1,11 @@
 # Frequently Asked Questions
 
-_NOTE: this page is meant to serve as a FAQ specifically for the Splunk Java SDK.
+_NOTE: this page is meant to serve as a FAQ specifically for the Splunk SDK for Java.
 For a more general FAQ about the Splunk Dev Platform in general, refer
 to the one on the Dev Portal: 
 [General FAQ](http://dev.splunk.com/view/SP-CAAADRT)_
 
-* 	**Can I contribute to the Splunk Java SDK?**
+* 	**Can I contribute to the Splunk SDK for Java?**
 
 	Yes! If you want to make a code contribution, please visit the 
         [Open Source](http://dev.splunk.com/view/opensource/SP-CAAAEDM)
