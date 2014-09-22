@@ -1,7 +1,7 @@
 # Splunk SDK for Java Release Instructions
 
 These are instructions on the various steps necessary to cut out a new
-release of the Splunk Java SDK. Even though the instructions are public,
+release of the Splunk SDK for Java. Even though the instructions are public,
 these steps are only meant to be taken by the SDK maintainers.
 
 ### Prerequisites
