@@ -28,8 +28,8 @@ these steps are only meant to be taken by the SDK maintainers.
       file in the root directory.
     * Update the `User-Agent` field of the `HttpService` class.
     * Update README.md
-    * Update the line `declare -r version="??"` in `deploy`.
-    * Update the version everywhere in `deploy.md`.
+    * **Update the line `declare -r version="??"` in `deploy`**.
+    * **Update the version everywhere in `deploy.md`**.
 * Make sure the version number change didn't break anything:
     * Have Jenkins run the `release/1.3` branch on its test matrix.
     * Run the SDK examples.
