@@ -10,6 +10,7 @@ these steps are only meant to be taken by the SDK maintainers.
     * Update if necessary. (For example, the version numbers will need updating.)
     * For updates that could apply to other SDKs as well, update the release instructions page for every other SDK.
 * Update changelog.
+* **If you've added any new examples, update the build.xml file**
 * Run test suite on full test matrix.
 * Install `random_numbers.spl` (found in `dist/` after running `ant dist` on the repository) on Linux (32-bit and 64-bit), MacOS X (64-bit), and Windows (32-bit and 64-bit), for all supported versions of Splunk in the test matrix, create a new random_numbers input, and check that it generates events by running the search "*" with time range "Real time (all time)".
 * Run all examples.
