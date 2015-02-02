@@ -75,6 +75,7 @@ these steps are only meant to be taken by the SDK maintainers.
     * Create both MD5 and SHA-512 hashes from *final* ZIP download. Docs will contact the Web team to upload these files.
 * Verify the posted JAR:
     * Download the JAR and make sure the checksum matches the original file.
+* If you need to sign the JAR, create a "Fast Track" Jira ticket with the attached JAR file.
 
 * Hand off to marketing to announce. See next section.
 
