@@ -60,6 +60,7 @@ these steps are only meant to be taken by the SDK maintainers.
 * Deploy to ArtifactoryOnline
     * Install [Apache Maven 3](http://maven.apache.org/download.cgi).
       * On Linux download [apache-maven-3.1.0-bin.tar.gz](http://www.poolsaboveground.com/apache/maven/maven-3/3.1.0/binaries/apache-maven-3.1.0-bin.tar.gz), untar to /opt, and add /opt/apache-maven-3.1.0/bin to your path.
+      * On OS X with [Homebrew](http://brew.sh/) installed `brew install maven`
       * On OS X with [MacPorts](http://www.macports.org/install.php) installed  
       `sudo port install maven3`
       * On Windows download [apache-maven-3.1.0-bin.zip](http://www.poolsaboveground.com/apache/maven/maven-3/3.1.0/source/apache-maven-3.1.0-src.zip), unzip to %PROGRAMFILES%, and add %PROGRAMFILES%\\apache-maven-3.1.0\\bin to your path.
