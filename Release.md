@@ -32,11 +32,11 @@ these steps are only meant to be taken by the SDK maintainers.
     * **Update the line `declare -r version="??"` in `deploy`**.
     * **Update the version everywhere in `deploy.md`**.
 * Make sure the version number change didn't break anything:
-    * Have Jenkins run the `release/1.4.0` branch on its test matrix.
+    * Have Jenkins run the `release/1.5.0` branch on its test matrix.
     * Run the SDK examples.
 * Build a new JAR and ZIP of the SDK: 
     * Make sure the JAR is built with **JDK 6**.
-    * Make sure the files reflect the current version (for example, `splunk-sdk-java-1.5.0.zip`, `splunk-1.4.0.jar`).
+    * Make sure the files reflect the current version (for example, `splunk-sdk-java-1.5.0.zip`, `splunk-1.5.0.jar`).
     * Commit the change to the `release/1.5.0` branch.
     * Send the JAR and ZIP files to your Docs team.
 * Merge to `master` locally. Ensure the commit message is "Release 1.5.0".
