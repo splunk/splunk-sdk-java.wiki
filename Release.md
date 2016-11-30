@@ -20,10 +20,10 @@ these steps are only meant to be taken by the SDK maintainers.
 
 ### Release Steps
 
-* Create release branch off of develop (`release/1.5.0`).
+* Create release branch off of develop (`release/1.6.0`).
     * `git checkout develop`
     * `git pull`
-    * `git checkout -b release/1.5.0`
+    * `git checkout -b release/1.6.0`
 * Update the version number:
     * Update the `version.number` property in the `build.xml`
       file in the root directory.
@@ -32,25 +32,25 @@ these steps are only meant to be taken by the SDK maintainers.
     * **Update the line `declare -r version="??"` in `deploy`**.
     * **Update the version everywhere in `deploy.md`**.
 * Make sure the version number change didn't break anything:
-    * Have Jenkins run the `release/1.5.0` branch on its test matrix.
+    * Have Jenkins run the `release/1.6.0` branch on its test matrix.
     * Run the SDK examples.
 * Build a new JAR and ZIP of the SDK: 
     * Make sure the JAR is built with **JDK 6**.
-    * Make sure the files reflect the current version (for example, `splunk-sdk-java-1.5.0.zip`, `splunk-1.5.0.jar`).
-    * Commit the change to the `release/1.5.0` branch.
+    * Make sure the files reflect the current version (for example, `splunk-sdk-java-1.6.0.zip`, `splunk-1.6.0.jar`).
+    * Commit the change to the `release/1.6.0` branch.
     * Send the JAR and ZIP files to your Docs team.
-* Merge to `master` locally. Ensure the commit message is "Release 1.5.0".
+* Merge to `master` locally. Ensure the commit message is "Release 1.6.0".
     * `git checkout master`
-    * `git merge --no-ff -m "Release 1.5.0" release/1.5.0`
+    * `git merge --no-ff -m "Release 1.6.0" release/1.6.0`
     * `git commit`
-* Tag the above commit as `1.5.0`.
-    * `git tag 1.5.0`
-* Push the `master` and the `1.5.0` tag to GitHub.
+* Tag the above commit as `1.6.0`.
+    * `git tag 1.6.0`
+* Push the `master` and the `1.6.0` tag to GitHub.
     * `git push origin master`
     * `git push --tags`
 * Delete the release branch:
-    * `git push origin :release/1.5.0`
-    * `git branch -d release/1.5.0`
+    * `git push origin :release/1.6.0`
+    * `git branch -d release/1.6.0`
 * Sanity check that released version works (clone SDK afresh, build, and run an example).
     * `git clone git@github.com:splunk/splunk-sdk-java.git`
     * `cd splunk-sdk-java`
