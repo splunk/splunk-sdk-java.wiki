@@ -7,7 +7,8 @@ these steps are only meant to be taken by the SDK maintainers.
 ### Prerequisites
 
 * Read through all of these release instructions.
-    * Update if necessary. (For example, the version numbers will need updating.)
+    * Update the version numbers in this document to the verison you're about to release.
+    * Update any steps if necessary.
     * For updates that could apply to other SDKs as well, update the release instructions page for every other SDK.
 * Update changelog.
 * **If you've added any new examples, update the build.xml file**
@@ -20,43 +21,43 @@ these steps are only meant to be taken by the SDK maintainers.
 
 ### Release Steps
 
-* Create release branch off of develop (`release/1.6.1`).
+* Create release branch off of develop (`release/1.6.2`).
     * `git checkout develop`
     * `git pull`
-    * `git checkout -b release/1.6.1`
+    * `git checkout -b release/1.6.2`
 * Update the version number:
     * Update the `version.number` property in the `build.xml`
       file in the root directory.
     * Update the `User-Agent` field of the `HttpService` class.
-    * Update README.md
+    * Update `README.md`.
     * **Update the line `declare -r version="??"` in `deploy`**.
     * **Update the version everywhere in `deploy.md`**.
 * Make sure the version number change didn't break anything:
-    * Have Jenkins run the `release/1.6.1` branch on its test matrix.
+    * Push the `release/1.6.2` branch.
+    * Wait for [Travis CI](https://travis-ci.org/splunk/splunk-sdk-java) to run tests against the `release/1.6.2` branch.
     * Run the SDK examples.
-* Build a new JAR and ZIP of the SDK: 
-    * Make sure the JAR is built with **JDK 6**.
-    * Make sure the files reflect the current version (for example, `splunk-sdk-java-1.6.1.zip`, `splunk-1.6.1.jar`).
-    * Commit the change to the `release/1.6.1` branch.
-    * Send the JAR and ZIP files to your Docs team.
-* Merge to `master` locally. Ensure the commit message is "Release 1.6.1".
+* Merge to `master` locally. Ensure the commit message is "Release 1.6.2".
     * `git checkout master`
-    * `git merge --no-ff -m "Release 1.6.1" release/1.6.1`
-    * `git commit`
-* Tag the above commit as `1.6.1`.
-    * `git tag 1.6.1`
-* Push the `master` and the `1.6.1` tag to GitHub.
+    * `git pull`
+    * `git merge --no-ff -m "Release 1.6.2" release/1.6.2`
+* Tag the above commit as `1.6.2`.
+    * `git tag 1.6.2`
+* Push the `master` and the `1.6.2` tag to GitHub.
     * `git push origin master`
     * `git push --tags`
 * Delete the release branch:
-    * `git push origin :release/1.6.1`
-    * `git branch -d release/1.6.1`
+    * `git push origin :release/1.6.2`
+    * `git branch -d release/1.6.2`
 * Sanity check that released version works (clone SDK afresh, build, and run an example).
     * `git clone git@github.com:splunk/splunk-sdk-java.git`
     * `cd splunk-sdk-java`
     * `git checkout master`
     * `ant dist`
     * `java -jar dist/examples/pivot.jar`
+* Build a new JAR and ZIP of the SDK: 
+    * Make sure the JAR is built with **JDK 6**.
+    * Download the ZIP from the [GitHub releases page](https://github.com/splunk/splunk-sdk-java/releases).
+    * Make sure the file names reflect the current version (for example, `splunk-sdk-java-1.6.2.zip`, `splunk-1.6.2.jar`).
 * Deploy to ArtifactoryOnline
     * Install [Apache Maven 3](http://maven.apache.org/download.cgi).
       * On Linux download [apache-maven-3.1.0-bin.tar.gz](http://www.poolsaboveground.com/apache/maven/maven-3/3.1.0/binaries/apache-maven-3.1.0-bin.tar.gz), untar to /opt, and add /opt/apache-maven-3.1.0/bin to your path.
@@ -69,14 +70,12 @@ these steps are only meant to be taken by the SDK maintainers.
     * Verify the contents of http://splunk.artifactoryonline.com/splunk/libs-releases/com/splunk/splunk/. See [deploy.md](https://github.com/splunk/splunk-sdk-java/blob/master/deploy.md) for guidance.
 * Work with Docs team to:
     * Post ZIP and JAR files.
+    * Create both MD5 and SHA-512 hashes from *final* ZIP download. Docs will contact the Web team to upload these files.
     * Update Readme. For point releases, the version number needs to be updated at a minimum.
-    * Update Changelog, includes a list of changes for the current version.
     * Update Dev Portal and push. For point releases, the "What's new" page and download links need to be updated at the very least.
     * Publish the API Reference (docs.splunk.com/Documentation/SDK).
-    * Create both MD5 and SHA-512 hashes from *final* ZIP download. Docs will contact the Web team to upload these files.
 * Verify the posted JAR:
     * Download the JAR and make sure the checksum matches the original file.
-* If you need to sign the JAR, create a "Fast Track" Jira ticket with the attached JAR file.
 
 * Hand off to marketing to announce. See next section.
 
