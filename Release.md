@@ -45,7 +45,7 @@ these steps are only meant to be taken by the SDK maintainers.
     * `java -jar dist/examples/pivot.jar`
 * Start release using github `releases-> draft a new release`
 * Build a new JAR and ZIP of the SDK: 
-    * Make sure the JAR is built with **JDK 6**.
+    * Make sure the JAR is built with **JDK 8**.
     * Download the ZIP from the [GitHub releases page](https://github.com/splunk/splunk-sdk-java/releases).
     * Make sure the file names reflect the current version (for example, `splunk-sdk-java-1.6.5.zip`, `splunk-1.6.5.jar`).
 * Deploy to ArtifactoryOnline
