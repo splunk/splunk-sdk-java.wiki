@@ -37,13 +37,13 @@ these steps are only meant to be taken by the SDK maintainers.
     * Wait for [Travis CI](https://travis-ci.org/splunk/splunk-sdk-java) to run tests against the `release/1.6.5` branch.
     * Run the SDK examples.
 * Send PR from release/1.6.5 to master; after approval then merge PR 
-* Start release using github `releases-> draft a new release`
 * Sanity check that released version works (clone SDK afresh, build, and run an example).
     * `git clone git@github.com:splunk/splunk-sdk-java.git`
     * `cd splunk-sdk-java`
     * `git checkout master`
     * `ant dist`
     * `java -jar dist/examples/pivot.jar`
+* Start release using github `releases-> draft a new release`
 * Build a new JAR and ZIP of the SDK: 
     * Make sure the JAR is built with **JDK 6**.
     * Download the ZIP from the [GitHub releases page](https://github.com/splunk/splunk-sdk-java/releases).
