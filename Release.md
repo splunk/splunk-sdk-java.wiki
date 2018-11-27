@@ -59,7 +59,7 @@ these steps are only meant to be taken by the SDK maintainers.
     * `./deploy production`
     * Verify the contents of http://splunk.artifactoryonline.com/splunk/libs-releases/com/splunk/splunk/. See [deploy.md](https://github.com/splunk/splunk-sdk-java/blob/master/deploy.md) for guidance.
 * Work with Docs team to:
-    * Post ZIP and JAR files.
+    * Post ZIP (download from github release page) and JAR (need to build on your local machine generated at /dist folder) files.
     * Create both MD5 and SHA-512 hashes from *final* ZIP download. Docs will contact the Web team to upload these files.
     * Update Readme. For point releases, the version number needs to be updated at a minimum.
     * Update Dev Portal and push. For point releases, the "What's new" page and download links need to be updated at the very least.
