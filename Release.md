@@ -9,10 +9,10 @@ These are instructions on the various steps necessary to cut out a new release o
 * Update changelog.
 
 ### Release Steps
-* Create release branch off of develop (`release/1.7.1`).
+* Create release branch off of develop (`release/1.8.0`).
   * `git checkout develop`
   * `git pull`
-  * `git checkout -b release/1.7.1`
+  * `git checkout -b release/1.8.0`
 
 * Update the version number:
   * Update the version property in the all `pom.xml` file in the root directory.
@@ -22,10 +22,10 @@ These are instructions on the various steps necessary to cut out a new release o
   * Update the version everywhere in `deploy.md`.
 
 * Make sure the version number change didn't break anything:
-  * Push the release/1.7.1 branch.
-  * Wait for Github Actions to run tests against the release/1.7.1 branch.
+  * Push the release/1.8.0 branch.
+  * Wait for Github Actions to run tests against the release/1.8.0 branch.
 
-* Send PR from release/1.7.1 to master; after approval then merge PR
+* Send PR from release/1.8.0 to master; after approval then merge PR
 
 * Sanity check that the released version works (clone SDK afresh, build).
   * `git clone git@github.com:splunk/splunk-sdk-java.git`
@@ -37,7 +37,7 @@ These are instructions on the various steps necessary to cut out a new release o
 * Build a new JAR and ZIP of the SDK:
   * Make sure the JAR is built with JDK 8.
   * Download the ZIP from the [GitHub releases page](https://github.com/splunk/splunk-sdk-java/releases).
-  * Make sure the file names reflect the current version (for example, `splunk-sdk-java-1.7.1.zip, splunk-1.7.1.jar`).
+  * Make sure the file names reflect the current version (for example, `splunk-sdk-java-1.8.0.zip, splunk-1.8.0.jar`).
 
 * Deploy to ArtifactoryOnline
   * This is now automated in Github Actions
